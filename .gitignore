@@ -1,0 +1,22 @@
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Python Environment/Cache
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+env/
+
+# Flet/Build Artifacts
+dist/
+build/
+*.exe
+*.app
+
+# OS Files
+.DS_Store
+Thumbs.db
